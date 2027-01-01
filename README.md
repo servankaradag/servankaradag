@@ -13,8 +13,8 @@
                             ..  ::::::::---------------========----. 
                             .  .:::::::::::::::---------:::::::----:  Contact:
                             .  .::..           .:::::.         .::.:. Email: ............ servankaradag@gmail.com
-                               .    ......   ..      .::...::::::-:.  LinkedIn: ......... [linkedin.com/in/servankaradag](https://linkedin.com/in/servankaradag)
-                               ...:.....      .. :--.::    ....:---.. Web: .............. servankaradag.dev
+                               .    ......   ..      .::...::::::-:.  LinkedIn: ......... linkedin.com/in/servankaradag
+                               ...:.....      .. :--.::    ....:---.. Web: .............. servankaradag.github.io
                            ..  .:.:......     ...:---.:.  .::::::-:::
                            ... .:::::...........::--=-:--::::-----:-: GitHub Stats:
                            ... .::::::::::....::::-===-::-----------: Profile: .......... servankaradag
